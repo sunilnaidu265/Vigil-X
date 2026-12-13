@@ -1,0 +1,15 @@
+ts,account,service,enc_type,src_host
+2026-12-13T04:12:07Z,svc_sql_prod,MSSQLSvc/app1.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:12:18Z,svc_sql_prod,MSSQLSvc/app2.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:12:28Z,svc_sql_prod,MSSQLSvc/app3.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:12:40Z,svc_sql_prod,MSSQLSvc/app4.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:12:48Z,svc_sql_prod,MSSQLSvc/app5.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:12:58Z,svc_sql_prod,MSSQLSvc/app6.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:13:06Z,svc_sql_prod,MSSQLSvc/app7.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:13:14Z,svc_sql_prod,MSSQLSvc/app8.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:13:22Z,svc_sql_prod,MSSQLSvc/app9.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:13:34Z,svc_sql_prod,MSSQLSvc/app10.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:13:43Z,svc_sql_prod,MSSQLSvc/app11.corp.local,0x17,FIN-WKS-2207
+2026-12-13T04:13:51Z,svc_sql_prod,MSSQLSvc/app12.corp.local,0x17,FIN-WKS-2207
+2026-12-13T02:00:00Z,websvc,HTTP/intra.corp.local,0x12,APPSRV-01
+2026-12-13T02:05:00Z,websvc,HTTP/intra.corp.local,0x12,APPSRV-01

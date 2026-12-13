@@ -1,0 +1,9 @@
+# Vigil-X
+out/
+*.db
+*.jsonl
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
